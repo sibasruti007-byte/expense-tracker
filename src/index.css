@@ -1,0 +1,27 @@
+*{
+  margin: 6px;
+  padding: 4px;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  color: rgb(12, 19, 227);
+
+}
+
+body{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(0, 0, 0);
+}
+.container{
+  width: 400px;
+  height: 500px;
+  background: #1e1e1e;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
